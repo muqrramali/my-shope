@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🔥 My Luxury Store</h1>
+<div id="product-list"></div>
+
+<a href="cart.html">🛒 Go to Cart</a>
+
+<script src="products.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
